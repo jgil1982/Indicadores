@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluación de Indicadores</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>📊 Evaluación de Indicadores de Iglesia Potencial Socia</h1>
+  </header>
+
+  <main>
+    <form id="indicadoresForm">
+      <!-- Cada indicador con campo Sí/No -->
+      <div class="indicador">
+        <label>1. La iglesia cuenta con un plan de trabajo anual alineado a misión y visión.</label>
+        <select name="indicador1" required>
+          <option value="">Seleccione</option>
+          <option value="1">Sí</option>
+          <option value="0">No</option>
+        </select>
+      </div>
+
+      <div class="indicador">
+        <label>2. El liderazgo pastoral y congregacional respalda la visión del ministerio infantil.</label>
+        <select name="indicador2" required>
+          <option value="">Seleccione</option>
+          <option value="1">Sí</option>
+          <option value="0">No</option>
+        </select>
+      </div>
+
+      <div class="indicador">
+        <label>3. El 100% de los líderes clave participan en reuniones de capacitación inicial.</label>
+        <select name="indicador3" required>
+          <option value="">Seleccione</option>
+          <option value="1">Sí</option>
+          <option value="0">No</option>
+        </select>
+      </div>
+
+      <div class="indicador">
+        <label>4. Los líderes implementan un programa contextualizado (PCA Lite).</label>
+        <select name="indicador4" required>
+          <option value="">Seleccione</option>
+          <option value="1">Sí</option>
+          <option value="0">No</option>
+        </select>
+      </div>
+
+      <div class="indicador">
+        <label>5. La iglesia capacita adecuadamente a su primer equipo de voluntarios.</label>
+        <select name="indicador5" required>
+          <option value="">Seleccione</option>
+          <option value="1">Sí</option>
+          <option value="0">No</option>
+        </select>
+      </div>
+
+      <div class="indicador">
+        <label>6. La iglesia establece una estructura operativa inicial.</label>
+        <select name="indicador6" required>
+          <option value="">Seleccione</option>
+          <option value="1">Sí</option>
+          <option value="0">No</option>
+        </select>
+      </div>
+
+      <div class="indicador">
+        <label>7. La iglesia completa su formalización legal y estatutaria.</label>
+        <select name="indicador7" required>
+          <option value="">Seleccione</option>
+          <option value="1">Sí</option>
+          <option value="0">No</option>
+        </select>
+      </div>
+
+      <div class="indicador">
+        <label>8. El Acuerdo de Colaboración se firma de manera oficial y documentada.</label>
+        <select name="indicador8" required>
+          <option value="">Seleccione</option>
+          <option value="1">Sí</option>
+          <option value="0">No</option>
+        </select>
+      </div>
+
+      <div class="indicador">
+        <label>9. La iglesia establece relaciones con al menos un actor local estratégico.</label>
+        <select name="indicador9" required>
+          <option value="">Seleccione</option>
+          <option value="1">Sí</option>
+          <option value="0">No</option>
+        </select>
+      </div>
+
+      <div class="indicador">
+        <label>10. Los líderes mantienen una reputación positiva sin conflictos registrados.</label>
+        <select name="indicador10" required>
+          <option value="">Seleccione</option>
+          <option value="1">Sí</option>
+          <option value="0">No</option>
+        </select>
+      </div>
+
+      <button type="button" id="calcularBtn">Calcular resultado</button>
+    </form>
+
+    <!-- Resultados -->
+    <section id="resultado">
+      <h2>Resultado del indicador</h2>
+      <p id="porcentaje"></p>
+      <div id="semaforo"></div>
+      <table id="tablaResumen">
+        <thead>
+          <tr>
+            <th>Indicador</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
